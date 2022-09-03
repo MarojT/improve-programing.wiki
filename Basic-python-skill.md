@@ -2,4 +2,23 @@ In this topic is some python skill that I need to improve.
 
 ## List
 
+List is a mutable sequence of value. These values  are called elements or items. List can create by enclose elements in square bracket.
+
+
+- Use for loop to traverse the element in list.
+
+- List operation
+> + operator to concatenates list.
+> * operator to repeats for given of time.
+
+- List slice
+
+- List methods
+Most list methods only modify the list and return None.
+> .append() to add new element.
+> .extend() take list as argument and appends all elements into list.
+> .sort() arranges the elements from low to high.
+
+
+
 ## Dictionary
