@@ -11,7 +11,6 @@ List is a mutable sequence of value. These values  are called elements or items.
 > (+) operator to concatenates list. <br>
 > (*) operator to repeats for given of time. <br>
 
-- List slice
 
 - List methods
 Most list methods only modify the list and return None.
@@ -19,6 +18,12 @@ Most list methods only modify the list and return None.
 > .extend() take list as argument and appends all elements into list. <br>
 > .sort() arranges the elements from low to high. <br>
 
+- Deleting elements
+> .pop() removed element by index and return removed value. <br>
+> del  removed element by index but not return removed value. <br>
+> .remove() remove exact element value. <br>
 
+-Objects and values
+When you create same two list you will get two object.
 
 ## Dictionary
