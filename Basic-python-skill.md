@@ -23,7 +23,7 @@ Most list methods only modify the list and return None.
 > del  removed element by index but not return removed value. <br>
 > .remove() remove exact element value. <br>
 
--Objects and values
+- Objects and values
 When you create same two list you will get two object.
 
 ## Dictionary
