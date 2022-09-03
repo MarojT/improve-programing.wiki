@@ -24,6 +24,6 @@ Most list methods only modify the list and return None.
 > .remove() remove exact element value. <br>
 
 - Objects and values
-When you create same two list you will get two object.
+> When you create same two list you will get two object.
 
 ## Dictionary
