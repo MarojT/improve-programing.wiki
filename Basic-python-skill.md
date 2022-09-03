@@ -8,16 +8,16 @@ List is a mutable sequence of value. These values  are called elements or items.
 - Use for loop to traverse the element in list.
 
 - List operation
-> + operator to concatenates list.
-> * operator to repeats for given of time.
+> (+) operator to concatenates list. <br>
+> (*) operator to repeats for given of time. <br>
 
 - List slice
 
 - List methods
 Most list methods only modify the list and return None.
-> .append() to add new element.
-> .extend() take list as argument and appends all elements into list.
-> .sort() arranges the elements from low to high.
+> .append() to add new element. <br>
+> .extend() take list as argument and appends all elements into list. <br>
+> .sort() arranges the elements from low to high. <br>
 
 
 
