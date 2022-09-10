@@ -1,4 +1,4 @@
-This wiki will record my improvement of my programing skill on weak area in 4 weeks.
+This wiki will record my improvement of my programing skill on weak area until midterm.
 
 ## weak area
 
